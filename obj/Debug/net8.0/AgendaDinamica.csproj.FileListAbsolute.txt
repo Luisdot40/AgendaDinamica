@@ -1,0 +1,14 @@
+C:\Users\Wander\source\repos\AgendaDinamica\bin\Debug\net8.0\AgendaDinamica.exe
+C:\Users\Wander\source\repos\AgendaDinamica\bin\Debug\net8.0\AgendaDinamica.deps.json
+C:\Users\Wander\source\repos\AgendaDinamica\bin\Debug\net8.0\AgendaDinamica.runtimeconfig.json
+C:\Users\Wander\source\repos\AgendaDinamica\bin\Debug\net8.0\AgendaDinamica.dll
+C:\Users\Wander\source\repos\AgendaDinamica\bin\Debug\net8.0\AgendaDinamica.pdb
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\AgendaDinamica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\AgendaDinamica.AssemblyInfoInputs.cache
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\AgendaDinamica.AssemblyInfo.cs
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\AgendaDinamica.csproj.CoreCompileInputs.cache
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\AgendaDinamica.dll
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\refint\AgendaDinamica.dll
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\AgendaDinamica.pdb
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\AgendaDinamica.genruntimeconfig.cache
+C:\Users\Wander\source\repos\AgendaDinamica\obj\Debug\net8.0\ref\AgendaDinamica.dll

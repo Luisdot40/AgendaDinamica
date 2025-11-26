@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AgendaDinamica/1.0.0": {
+        "runtime": {
+          "AgendaDinamica.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AgendaDinamica/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
